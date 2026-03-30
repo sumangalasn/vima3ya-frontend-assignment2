@@ -52,7 +52,7 @@ A production-grade React application featuring secure client-side authentication
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/YOUR_USERNAME/adminOS-dashboard.git
+git clone https://github.com/sumangalasn/Vima3ya-frontend-assigment2/User-dashboard.git
 cd adminOS-dashboard
 
 # 2. Install dependencies
