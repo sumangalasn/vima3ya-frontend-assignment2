@@ -1,3 +1,38 @@
+
+## 🗺️ Complete Flow Map
+```
+index.html
+    ↓
+main.jsx  (React mounts)
+    ↓
+App.jsx
+    ├── AuthProvider     (loads localStorage → isLoggedIn?)
+    ├── UsersProvider    (loads favorites from localStorage)
+    └── BrowserRouter
+            ↓
+       ProtectedRoute
+            ↓
+    ┌───── false ─────────────────┐
+    ↓                             ↓
+LoginPage                      Layout
+    ↓                        ┌────┴────┐
+  submit                  Navbar   <Outlet>
+    ↓                             ↓
+AuthContext.login()      ┌────────┼────────┐
+    ↓                    ↓        ↓        ↓
+localStorage save   Dashboard Favorites UserDetail
+    ↓                    ↓
+navigate(/dashboard) useFilteredUsers
+                         ↓
+                     useDebounce
+                         ↓
+                     UserCard (memo)
+                         ↓
+                    click favorite → UsersContext
+                         ↓
+                    click card → /users/:id
+
+
 # AdminOS — User Dashboard & Authentication
 
 A production-grade React application featuring secure client-side authentication, global state management via Context API, and efficient user data handling from a public REST API.
